@@ -3,16 +3,20 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Minette - Bubbleplace</title>
+        <title>Collection JV - Bubbleplace</title>
         <meta type="description" content="Voici mon portfolio" />
         <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=palette" />
         <link rel="stylesheet" href="styles/styles.css" type="text/css">
+        <script src="https://cdn.weglot.com/weglot.min.js"></script>
+        <script src="js/weglot-init.js"></script>
     </head>
-    <div>
+    <body>
         <header>
             <div class="boxed">
                 <div class="flex aligncenter space-between">
-                     <!-- GROUPE GAUCHE -->
+                    <!-- GROUPE GAUCHE -->
                     <div class="left-group flex aligncenter">
                         <a href="img/website/Apopo_logo.png" class="header-logo">
                         <img src="img/website/Apopo_logo.png">
@@ -35,11 +39,35 @@
                             </li>
                         </ul>
                     </div>
-
+                    <!-- Header menu boutons -->
                     <ul class="header-menu header-menu-main">
                         <li><a href="#accueil">Accueil</a></li>
                         <li><a href="#description">Description</a></li>
-                        <li><a href="#Minette">Minette</a></li> 
+                        <li><a href="#consoles">Consoles</a></li>
+                        <li class="dropdown">
+                            <a href="#jeux">Jeux<span class="dropdown-arrow">▼</span></a>
+                            <ul class="submenu">
+                                <li><a href="#snes">SNES</a></li> 
+                                <li><a href="#n64">N64</a></li>
+                                <li><a href="#gamecube">GameCube</a></li>
+                                <li><a href="#gba">GBA</a></li>
+                                <li><a href="#ds">DS</a></li>
+                                <li><a href="#3ds">3DS</a></li>
+                                <li><a href="#wii">Wii</a></li>
+                                <li><a href="#wiiu">Wii U</a></li>
+                                <li><a href="#switch">Switch</a></li>
+                                <li><a href="#pc">PC</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#goodies">Goodies<span class="dropdown-arrow">▼</span></a>
+                            <ul class="submenu">
+                                <li><a href="#amiibo">Amiibo</a></li>
+                                <li><a href="#peluches">Peluches</a></li>
+                                <li><a href="#livres">Mangas&Artbooks</a></li>
+                                <li><a href="#divers">Divers</a></li>
+                            </ul>
+                        </li>
                         <li><a href="./index.html#realisations">Retour</a></li>
                     </ul>
                     <button class="header-menu-mobile" type="button" onclick="openMenu()" aria-label="Ouvrir le menu">
@@ -51,12 +79,12 @@
         </header>
 
         <div id="accueil" class="slider">
-            <img src="img/Gallery_6/M_big_profil2.jpg" class="slider-background">
-            <div class="slider-content">
-                <h1>[Bonus]</h1>
-                <p>Minette</p>
+                <img src="img/Gallery_6/Collection_JV.jpg" class="slider-background">
+                <div class="slider-content">
+                    <h1>Collection JV</h1>
+                    <p>Mon petit musée</p>
+                </div>
             </div>
-        </div>
 
         <div id="description" class="section">
             <div class="boxed">
@@ -65,71 +93,492 @@
                         <h2>Description</h2> 
                     </div>
                     <div class="w60 wm100">
-                        <p>J'aime les chats et j'ai une page à combler, alors voici une section rien que pour ma princesse sur pattes. <br> <br>Voici Minette, elle aime dormir et réclamer des câlins, elle me suit partout et parfois, elle est têtue quand elle réclame quelque chose. C'est une chatte heureuse, adorable. <br><br>Cette page est éphémère jusqu'en milieu Avril 2026.</p>
+                        <p>J'aime collectionner des jeux vidéos rétros et les conserver comme une sorte de musée. Mes jeux en boîtes sont tous au complets (cartouches, manuels...) à l'exeption de 3 d'entres eux minimum. Aussi, ceci est une collection physique, car j'ai beaucoup de jeux de l'ère GBA, DS, 3DS et Switch en digital. Bonne visite !</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div id="Minette" class="section dark">
-            <div class="boxed text-center">
-                <h2>Minette</h2>
+        <div id="consoles" class="section dark">
+            <div class="boxed text-center"> 
+                <h2>Consoles</h2>
                 <div class="flex wrap gap20 space-between">
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_sit2.jpg"><img src="img/Gallery_6/M_sit2.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/Super_Famicom.jpg"><img src="img/Gallery_6/Consoles/Super_Famicom.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_sit3.jpg"><img src="img/Gallery_6/M_sit3.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/Gamecube.jpg"><img src="img/Gallery_6/Consoles/Gamecube.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_look.jpg"><img src="img/Gallery_6/M_look.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/Gamecube-Controllers.jpg"><img src="img/Gallery_6/Consoles/Gamecube-Controllers.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_down.jpg"><img src="img/Gallery_6/M_down.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/Gameboy_Player_box.jpg"><img src="img/Gallery_6/Consoles/Gameboy_Player_box.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_eyes.jpg"><img src="img/Gallery_6/M_eyes.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/Gameboy_Player.jpg"><img src="img/Gallery_6/Consoles/Gameboy_Player.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_chair.jpg"><img src="img/Gallery_6/M_chair.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/3DS.jpg"><img src="img/Gallery_6/Consoles/3DS.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay1.jpg"><img src="img/Gallery_6/M_lay1.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/3DS_Cards.jpg"><img src="img/Gallery_6/Consoles/3DS_Cards.jpg"></a>
                     </div>
                     <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay2.jpg"><img src="img/Gallery_6/M_lay2.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay3.jpg"><img src="img/Gallery_6/M_lay3.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay4.jpg"><img src="img/Gallery_6/M_lay4.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay5.jpg"><img src="img/Gallery_6/M_lay5.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay6.jpg"><img src="img/Gallery_6/M_lay6.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay7.jpg"><img src="img/Gallery_6/M_lay7.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay8.jpg"><img src="img/Gallery_6/M_lay8.jpg"></a>
-                    </div>
-                    <div class="w32 wm47 gallery1">
-                        <a href="img/Gallery_6/M_lay9.jpg"><img src="img/Gallery_6/M_lay9.jpg"></a>
+                            <a href="img/Gallery_6/Consoles/WIIU.jpg"><img src="img/Gallery_6/Consoles/WIIU.jpg"></a>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div>
-            <footer id="infos">
-                <br><br><br>&copy; Copyright 2026 Apo – All rights reserved.
-            </footer>
+        <div id="snes" class="section dark">
+            <div class="boxed text-center"> 
+                <h2>SNES/Super Famicom</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/Super_Mario_World.jpg"><img src="img/Gallery_6/SNES/Super_Mario_World.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/Super_Mario_Kart.jpg"><img src="img/Gallery_6/SNES/Super_Mario_Kart.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/Yoshi_Island.jpg"><img src="img/Gallery_6/SNES/Yoshi_Island.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/Kirby_Super_Star.jpg"><img src="img/Gallery_6/SNES/Kirby_Super_Star.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/Zelda_ALTTP.jpg"><img src="img/Gallery_6/SNES/Zelda_ALTTP.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/DK_Country.jpg"><img src="img/Gallery_6/SNES/DK_Country.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/DK_Country_2.jpg"><img src="img/Gallery_6/SNES/DK_Country_2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/SNES/DK_Country_3.jpg"><img src="img/Gallery_6/SNES/DK_Country_3.jpg"></a>
+                    </div>
+                </div>
+            </div>
         </div>
-    
+
+        <div id="n64" class="section dark">
+            <div class="boxed text-center"> 
+                <h2>Nintendo 64</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Super_Mario_64.jpg"><img src="img/Gallery_6/N64/Super_Mario_64.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Mario_Kart_64.jpg"><img src="img/Gallery_6/N64/Mario_Kart_64.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Mario_Story.jpg"><img src="img/Gallery_6/N64/Mario_Story.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Mario_Party_2.jpg"><img src="img/Gallery_6/N64/Mario_Party_2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Mario_Party_3.jpg"><img src="img/Gallery_6/N64/Mario_Party_3.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Yoshi_Story.jpg"><img src="img/Gallery_6/N64/Yoshi_Story.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/N64/Kirby_64.jpg"><img src="img/Gallery_6/N64/Kirby_64.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="gamecube" class="section dark">
+                <div class="boxed text-center"> 
+                    <h2>Gamecube</h2>
+                    <div class="flex wrap gap20 space-between">
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Super_Mario_Sunshine.jpg"><img src="img/Gallery_6/Gamecube/Super_Mario_Sunshine.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Paper_Mario_TTYD.jpg"><img src="img/Gallery_6/Gamecube/Paper_Mario_TTYD.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Mario_Kart_DoubleDash.jpg"><img src="img/Gallery_6/Gamecube/Mario_Kart_DoubleDash.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Mario_Party_6.jpg"><img src="img/Gallery_6/Gamecube/Mario_Party_6.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Mario_Party_7.jpg"><img src="img/Gallery_6/Gamecube/Mario_Party_7.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Luigi_Mansion.jpg"><img src="img/Gallery_6/Gamecube/Luigi_Mansion.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Zelda_Twiligt_Princess.jpg"><img src="img/Gallery_6/Gamecube/Zelda_Twiligt_Princess.jpg"></a>
+                        </div>
+                        <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Gamecube/Rayman3.jpg"><img src="img/Gallery_6/Gamecube/Rayman3.jpg"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="gba" class="section dark">
+            <div class="boxed text-center"> 
+                <h2>Game Boy Advance</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/GBA/Pokemon_Emeraude.jpg"><img src="img/Gallery_6/GBA/Pokemon_Emeraude.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="ds" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Nintendo DS</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/DS/Pokemon_Soulsilver.jpg"><img src="img/Gallery_6/DS/Pokemon_Soulsilver.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/DS/Pokemon_Noire.jpg"><img src="img/Gallery_6/DS/Pokemon_Noire.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="3ds" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Nintendo 3DS</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/Super_Mario_3DLand.jpg"><img src="img/Gallery_6/3DS/Super_Mario_3DLand.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/New_Super_Mario_Bros_2.jpg"><img src="img/Gallery_6/3DS/New_Super_Mario_Bros_2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/MarioKart7.jpg"><img src="img/Gallery_6/3DS/MarioKart7.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/M&L_Superstar_Saga.jpg"><img src="img/Gallery_6/3DS/M&L_Superstar_Saga.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/M&L_DreamTeamBros.jpg"><img src="img/Gallery_6/3DS/M&L_DreamTeamBros.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/M&L_PaperJamBros.jpg"><img src="img/Gallery_6/3DS/M&L_PaperJamBros.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/Luigi_Mansion_2.jpg"><img src="img/Gallery_6/3DS/Luigi_Mansion_2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/Paper_Mario_StickerStar.jpg"><img src="img/Gallery_6/3DS/Paper_Mario_StickerStar.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/Yoshi_Woolly_World.jpg"><img src="img/Gallery_6/3DS/Yoshi_Woolly_World.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/3DS/Animal_Crossing_New_Leaf.jpg"><img src="img/Gallery_6/3DS/Animal_Crossing_New_Leaf.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="wii" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Nintendo Wii</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Super_Mario_Galaxy.jpg"><img src="img/Gallery_6/Wii/Super_Mario_Galaxy.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Super_Mario_Galaxy_2.jpg"><img src="img/Gallery_6/Wii/Super_Mario_Galaxy_2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Mario_Kart_Wii.jpg"><img src="img/Gallery_6/Wii/Mario_Kart_Wii.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/DK_country_Returns.jpg"><img src="img/Gallery_6/Wii/DK_country_Returns.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Pikmin.jpg"><img src="img/Gallery_6/Wii/Pikmin.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Pikmin2.jpg"><img src="img/Gallery_6/Wii/Pikmin2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Zelda_SKywardSword.jpg"><img src="img/Gallery_6/Wii/Zelda_SKywardSword.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Wii/Kirby_Adventure_Wii.jpg"><img src="img/Gallery_6/Wii/Kirby_Adventure_Wii.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="wiiu" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Nintendo Wii U</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/WiiU/Paper_Mario_Color_Splash.jpg"><img src="img/Gallery_6/WiiU/Paper_Mario_Color_Splash.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/WiiU/DK_Country_TropicalFreeze.jpg"><img src="img/Gallery_6/WiiU/DK_Country_TropicalFreeze.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/WiiU/Splatoon.jpg"><img src="img/Gallery_6/WiiU/Splatoon.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/WiiU/Pikmin3.jpg"><img src="img/Gallery_6/WiiU/Pikmin3.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/WiiU/Zelda_WindWaker.jpg"><img src="img/Gallery_6/WiiU/Zelda_WindWaker.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="switch" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Nintendo Switch</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Super_Mario_Odyssey.jpg"><img src="img/Gallery_6/Switch/Super_Mario_Odyssey.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Super_Mario_3D_Allstars.jpg"><img src="img/Gallery_6/Switch/Super_Mario_3D_Allstars.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Super_Mario_3DWorld.jpg"><img src="img/Gallery_6/Switch/Super_Mario_3DWorld.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Super_Mario_Wonder.jpg"><img src="img/Gallery_6/Switch/Super_Mario_Wonder.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/NSMBDeluxe.jpg"><img src="img/Gallery_6/Switch/NSMBDeluxe.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/MK8D.jpg"><img src="img/Gallery_6/Switch/MK8D.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Paper_Mario_Origami.jpg"><img src="img/Gallery_6/Switch/Paper_Mario_Origami.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Mario_Party_Superstars.jpg"><img src="img/Gallery_6/Switch/Mario_Party_Superstars.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Mario_Party_Jamboree.jpg"><img src="img/Gallery_6/Switch/Mario_Party_Jamboree.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/M&L_Brothership.jpg"><img src="img/Gallery_6/Switch/M&L_Brothership.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Luigi_Mansion_3.jpg"><img src="img/Gallery_6/Switch/Luigi_Mansion_3.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Yoshi_Crafted_World.jpg"><img src="img/Gallery_6/Switch/Yoshi_Crafted_World.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Kirby_Forgotten_Land.jpg"><img src="img/Gallery_6/Switch/Kirby_Forgotten_Land.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Pikmin4.jpg"><img src="img/Gallery_6/Switch/Pikmin4.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Super_Smash_Bros.jpg"><img src="img/Gallery_6/Switch/Super_Smash_Bros.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/DK_Bananza.jpg"><img src="img/Gallery_6/Switch/DK_Bananza.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Switch/Yoshi_MBook.jpg"><img src="img/Gallery_6/Switch/Yoshi_MBook.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="pc" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> PC</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/PCROM/Rayman2.jpg"><img src="img/Gallery_6/PCROM/Rayman2.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="amiibo" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Amiibo</h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/Mario(Smash).jpg"><img src="img/Gallery_6/Amiibo/Mario(Smash).jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/Yoshi&Poochy.jpg"><img src="img/Gallery_6/Amiibo/Yoshi&Poochy.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/Boo.jpg"><img src="img/Gallery_6/Amiibo/Boo.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/Link_C.jpg"><img src="img/Gallery_6/Amiibo/Link_C.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/Kirby.jpg"><img src="img/Gallery_6/Amiibo/Kirby.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/Pikmin.jpg"><img src="img/Gallery_6/Amiibo/Pikmin.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Amiibo/ACNL.jpg"><img src="img/Gallery_6/Amiibo/ACNL.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="peluches" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Peluches </h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Gobou.jpg"><img src="img/Gallery_6/Goodies/Peluche_Gobou.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Nymphaly.jpg"><img src="img/Gallery_6/Goodies/Peluche_Nymphaly.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_UmbreonB.jpg"><img src="img/Gallery_6/Goodies/Peluche_UmbreonB.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_UmbreonS.jpg"><img src="img/Gallery_6/Goodies/Peluche_UmbreonS.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Kaiminus.jpg"><img src="img/Gallery_6/Goodies/Peluche_Kaiminus.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Kirby_Cafeee.jpg"><img src="img/Gallery_6/Goodies/Peluche_Kirby_Cafeee.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Kirbys.jpg"><img src="img/Gallery_6/Goodies/Peluche_Kirbys.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Bobomb.jpg"><img src="img/Gallery_6/Goodies/Peluche_Bobomb.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Yoshi.jpg"><img src="img/Gallery_6/Goodies/Peluche_Yoshi.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Boo.jpg"><img src="img/Gallery_6/Goodies/Peluche_Boo.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Peluche_Toad.jpg"><img src="img/Gallery_6/Goodies/Peluche_Toad.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="livres" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Mangas & Artbooks </h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Artbook_MarioOdyssey.jpg"><img src="img/Gallery_6/Goodies/Artbook_MarioOdyssey.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Artbook_Splatoon.jpg"><img src="img/Gallery_6/Goodies/Artbook_Splatoon.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Artbook_Kirby.jpg"><img src="img/Gallery_6/Goodies/Artbook_Kirby.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_Manga1.jpg"><img src="img/Gallery_6/Goodies/Mario_Manga1.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_Manga2.jpg"><img src="img/Gallery_6/Goodies/Mario_Manga2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_Manga3.jpg"><img src="img/Gallery_6/Goodies/Mario_Manga3.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_Manga4.jpg"><img src="img/Gallery_6/Goodies/Mario_Manga4.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_Manga5.jpg"><img src="img/Gallery_6/Goodies/Mario_Manga5.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_Manga6.jpg"><img src="img/Gallery_6/Goodies/Mario_Manga6.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Mario_MangaS.jpg"><img src="img/Gallery_6/Goodies/Mario_MangaS.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Kirby_Manga1.jpg"><img src="img/Gallery_6/Goodies/Kirby_Manga1.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Kirby_Manga2.jpg"><img src="img/Gallery_6/Goodies/Kirby_Manga2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Kirby_Manga3.jpg"><img src="img/Gallery_6/Goodies/Kirby_Manga3.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Kirby_Manga4.jpg"><img src="img/Gallery_6/Goodies/Kirby_Manga4.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Zelda_MangasB.jpg"><img src="img/Gallery_6/Goodies/Zelda_MangasB.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Zelda_MangasTP1.jpg"><img src="img/Gallery_6/Goodies/Zelda_MangasTP1.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Zelda_MangasTP2.jpg"><img src="img/Gallery_6/Goodies/Zelda_MangasTP2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/ACNH_Manga1.jpg"><img src="img/Gallery_6/Goodies/ACNH_Manga1.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/ACNH_Manga2.jpg"><img src="img/Gallery_6/Goodies/ACNH_Manga2.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/ACNH_Manga_IleDeLaDetente.jpg"><img src="img/Gallery_6/Goodies/ACNH_Manga_IleDeLaDetente.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Rosalina_Storybook.jpg"><img src="img/Gallery_6/Goodies/Rosalina_Storybook.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="divers" class="section dark">
+            <div class="boxed text-center"> 
+                <h2> Divers </h2>
+                <div class="flex wrap gap20 space-between">
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/MK_toys.jpg"><img src="img/Gallery_6/Goodies/MK_toys.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/PaperMario_Carnet.jpg"><img src="img/Gallery_6/Goodies/PaperMario_Carnet.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Trophee.jpg"><img src="img/Gallery_6/Goodies/Trophee.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/Super_Mario_Bros_Movie.jpg"><img src="img/Gallery_6/Goodies/Super_Mario_Bros_Movie.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/ACNH_Lamp.jpg"><img src="img/Gallery_6/Goodies/ACNH_Lamp.jpg"></a>
+                    </div>
+                    <div class="w32 wm47 gallery1">
+                            <a href="img/Gallery_6/Goodies/ACNL_Balloon.jpg"><img src="img/Gallery_6/Goodies/ACNL_Balloon.jpg"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- Lightbox / visualiseur plein écran -->
         <div id="lightbox" class="hidden" aria-hidden="true">
             <button class="lb-close" aria-label="Fermer">&times;</button>
@@ -139,7 +588,8 @@
                 <div class="lb-caption"></div>
             </div>
             <button class="lb-next" aria-label="Suivant">&#10095;</button>
-        </div>   
+        </div>
+
         <script src="js/app.js"></script>
     </body>
 </html>
